@@ -8,3 +8,7 @@ For all text you can choose color, font, size, shadows, and outline.
 You can choose update how often update (it also update on tap) and if you want to use alarm manager or not, it will not not kill your battery!
 
 See **Guide** page for info
+
+![CLW screenshot](http://oi61.tinypic.com/rwug4o.jpg)
+![top screenshot](http://oi62.tinypic.com/s0wlzn.jpg)
+![setting](![top screenshot](http://oi62.tinypic.com/s0wlzn.jpg))
