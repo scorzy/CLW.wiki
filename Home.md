@@ -11,4 +11,4 @@ See **Guide** page for info
 
 ![CLW screenshot](http://oi61.tinypic.com/rwug4o.jpg)
 ![top screenshot](http://oi62.tinypic.com/s0wlzn.jpg)
-![setting](http://oi58.tinypic.com/wwgn0i.jpg)
+![setting](https://github.com/scorzy/CLW/blob/master/release/example/main.jpg?raw=true)
