@@ -13,3 +13,4 @@
 * [Wi-Fi](https://github.com/scorzy/CLW/wiki/Wi-Fi)
 * [Images](https://github.com/scorzy/CLW/wiki/Image)
 * [Bar](https://github.com/scorzy/CLW/wiki/Bar)
+* [Bar](https://github.com/scorzy/CLW/wiki/Cpu)
