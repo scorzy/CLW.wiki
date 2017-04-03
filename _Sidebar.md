@@ -1,4 +1,4 @@
-#CLW
+# CLW
 * [Home](https://github.com/scorzy/CLW/wiki)
 * [Guide](https://github.com/scorzy/CLW/wiki/Guide)
 * [Confiration](https://github.com/scorzy/CLW/wiki/Configurations-and-Color)
